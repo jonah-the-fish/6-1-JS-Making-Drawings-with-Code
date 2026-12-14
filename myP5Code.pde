@@ -18,6 +18,7 @@ void draw(){
   ellipse (193, 71, 5, 5);
   ellipse (180, 83, 2, 2);
   line(165, 97, 195, 97);
+  line (70, 207, 134, 158);
 }
 
 //🟡Extra FUN Features Ms. Hall Added
